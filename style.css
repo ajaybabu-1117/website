@@ -1,0 +1,493 @@
+*{
+   
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html{
+    /*overflow: hidden;*/
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+.header{
+    height: 80px;
+    width: 100%;
+    box-shadow: 0px 0px 10px gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 70px;
+    background: rgba(255,255,255,0.5);
+    backdrop-filter: blur(20px);
+    position: fixed;
+    top: 0;
+    z-index: 1;
+
+}
+.header i{
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+.header h2{
+    color: green;
+}
+
+.header h2 span{
+    color: orangered;
+}
+
+.header .links a{
+    text-decoration: none;
+    color: black;
+    transition: 0.4s;
+    font-weight: 500;
+    position: relative;
+}
+
+.header .links a span{
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 4px;
+    background-color: blue;
+    transition: all ease-in 300ms;
+}
+.header .links a:hover span{
+    width: 100%;
+
+}
+.header .links{
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+}
+
+.container .left{
+    height: 690px;
+    
+    width: 50%;
+    margin:10px;
+    margin-left: 25px;
+}
+.container .right{
+    height: 550px;
+    width: 40%;
+    background: url('ft.jpg');
+    background-size: center;
+    background-position: center;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px 2px rgba(128, 128, 128, 0.267);
+
+}
+.container{
+    margin-top: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container .left .sol{
+    background-color: rgba(10, 66, 232, 0.167);
+    color: rgb(12, 54, 180);
+    padding: 7px;
+    border-radius: 30px;
+    font-weight: 550;
+    width: fit-content;
+    font-size: 14px;
+    padding: 8px 15px;
+}
+.container .left h1{
+    margin-top: 14px;
+    font-size: 58px;
+    color: rgba(0, 0, 0, 0.863);
+}
+.container .left h1 span{
+    color: rgba(25, 6, 231, 0.81);
+}
+.container .left p{
+    margin-top: 15px;
+    color: rgba(14, 14, 14, 0.805);
+    font-size: 25px;
+    font-weight:375;
+    align-content: justify;
+}
+.container .left button{
+    margin-top: 25px;
+    padding: 15px 20px;
+    font-size: 18px;
+    background-color: rgba(12, 67, 231, 0.863);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+.container .left button:hover{
+    background-color: rgba(10, 45, 173, 0.863);
+}
+.header .links button{
+    
+    padding: 10px 40px;
+    font-size: 16px;
+    background-color: rgba(37, 9, 220, 0.781);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+span{
+    color:rgba(17, 17, 203, 0.763)
+}
+.container-2{
+    width: 100%;
+    height: 200px;
+    margin-top:70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    padding-top: 50px;
+}
+.container-2 .p1{
+    font-size: 20px;
+    color: rgba(11, 11, 11, 0.868);
+    font-weight: 400;
+}
+.container .left .lc{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.container .left .lc p{
+    font-size: 14px;
+    color: rgba(12, 12, 12, 0.705);
+    font-weight: 400;
+    margin-left: 10px;
+}
+.about-container {
+    width: 95%;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.about-container .title{
+    width: 95%;
+    padding:25px 0;
+    text-align: center;
+    margin-bottom: 10px;
+
+}
+.about-container .title h2{
+    font-size: 32px;
+    background: linear-gradient(120deg, rgba(199, 59, 199, 0.715), rgb(184, 88, 104));
+    color: transparent;
+    background-clip: text;
+    font-weight: 700;
+}
+.about-container .information{
+    display: flex;
+}
+.about-container .information .right{
+    width: 50%;
+    height: 400px;
+    background: url('ft.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+}
+.about-container .information .left{
+    width: 50%;
+    height: 400px;
+    margin-right: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.about-container .information:nth-child(2){
+    display: flex;
+    flex-direction: row-reverse;
+
+}
+.about-container .information .left:nth-last-child(1){
+    margin-top:20px;
+}
+/* pure-css-themes.css */
+:root {
+  --bg-light: #f0f0f0;
+  --text-light: #333;
+  --bg-dark: #121212;
+  --text-dark: #e0e0e0;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-light);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.service{
+    width: 90%;
+    padding:  4%;
+
+  
+}
+.service .title{
+    width: 100%;
+
+   
+}
+.service .title h2{
+    display: flex;
+    font-size: 40px;
+    font-weight: 600;
+    align-items: center;
+    background: linear-gradient(130deg,blue,violet);
+    color: transparent;
+    background-clip: text;
+   
+}
+.service .card-con{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+
+}
+service .card-con{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    
+
+}
+.service .card-con .card{
+    width: 20%;
+    height: 300px;
+    border: 2px solid black ;
+
+}
+.service .card-con .card{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden ;
+    gap: 15px;
+    
+    border-radius: 10px;
+    
+    
+}
+.service .card-con .card:hover{
+    transform: translateY(-15px);
+    box-shadow: 0 0 20px black;
+}
+.service .card-con .card .card-image{
+    width: 100%;
+    height: 130px;
+    object-fit: fill;
+    overflow: hidden ;
+   
+    
+}
+.service .card-con .card .card-title{
+    font-size: 18px;
+    font-weight: 600px;
+    display: flex;
+    justify-content: center;
+    
+   
+}
+.service .card-con .card .card-text{
+    font-size: 14px;
+    text-align: justify;
+
+  
+    line-height: 1.4;
+}
+.foot-con{
+    height: 350px;
+    width: 100%;
+    padding: 20px 5%;
+    background: #333;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+.foot-con .col-1{
+    height: 100%;
+    width: 35%;
+    background:#333;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    align-items: start;
+    justify-content:start;
+}
+.foot-con .col-2{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    color: white;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 1.2em;
+    
+
+}
+.foot-con .col-2 p{
+    transition: all ease 0.1s ;
+    padding-left: 15px;
+
+
+}
+.foot-con .col-2 p:hover{
+    transform: translateX(10px);
+}
+@media screen and (max-width:768px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .header {
+        height: 70px;
+        padding: 0 16px;
+    }
+
+    .header h2 {
+        font-size: 24px;
+    }
+
+    .header .links {
+        display: none;
+    }
+
+    .header i {
+        display: block;
+        font-size: 30px;
+    }
+
+    .container {
+        margin-top: 95px;
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 14px;
+    }
+
+    .container .left,
+    .container .right {
+        width: 100%;
+        margin: 0;
+    }
+
+    .container .left {
+        height: auto;
+    }
+
+    .container .right {
+        height: 240px;
+    }
+
+    .container .left h1 {
+        font-size: 34px;
+        line-height: 1.25;
+    }
+
+    .container .left p {
+        font-size: 17px;
+        line-height: 1.5;
+    }
+
+    .container .left .lc {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .container .left button {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .container-2 {
+        height: auto;
+        margin-top: 30px;
+        padding: 30px 14px 0 14px;
+        text-align: center;
+    }
+
+    .about-container {
+        width: 100%;
+        padding: 0 14px;
+    }
+
+    .about-container .information,
+    .about-container .information:nth-child(2) {
+        flex-direction: column;
+        gap: 14px;
+        margin-bottom: 24px;
+    }
+
+    .about-container .information .left,
+    .about-container .information .right {
+        width: 100%;
+        height: auto;
+        margin: 0;
+    }
+
+    .about-container .information .right {
+        height: 220px;
+    }
+
+    .service {
+        width: 100%;
+        padding: 20px 14px;
+    }
+
+    .service .title h2 {
+        font-size: 30px;
+    }
+
+    .service .card-con {
+        gap: 14px;
+    }
+
+    .service .card-con .card {
+        width: 100%;
+        height: auto;
+        min-height: 320px;
+    }
+
+  .foot-con{
+    height: 600px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 1.25em,1em;
+
+  }
+  .foot-con .col-1{
+    width: 45%;
+    height: auto;
+  }
+    .foot-con .col-1 p:nth-child(3){
+    display: none;
+    gap: 1em;
+  }
+  .foot-con .col-2{
+    width: 45%;
+    height: auto;
+
+  }
+
+}
